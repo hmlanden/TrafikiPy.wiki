@@ -5,7 +5,7 @@
 * 'Police_Force' : 'Police Force', 
 * 'Accident_Severity' : 
 * 'Number_of_Vehicles' : Number of vehicles involved in the accident
-* 'Number_of_Casualties' : Number of casualties (as reported to the police)
+* 'Number_of_Casualties' : Total number of injuries (as reported to the police)
 * 'Date' : Date of the accident in Day/Month/Year format
 * 'Day_of_Week' : Integer from 1-7 where 1 is Sunday, 2 is Monday, and so on
 * 'Time' : Time the accident was reported, in UTC+0.

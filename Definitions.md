@@ -25,7 +25,7 @@
 * 'Road_Surface_Conditions' : 'Road Surface Conditions', 
 * 'Special_Conditions_at_Site' : 'Special Conditions at Site', 
 * 'Carriageway_Hazards' : 'Carriageway Hazards', 
-* 'Urban_or_Rural_Area' : 'Urban or Rural Area', 
+* 'Urban_or_Rural_Area' : 1 is Urban and 2 is Rural
 * 'Did_Police_Officer_Attend_Scene_of_Accident' : 'Police Attended Scene of Accident', 
 * 'LSOA_of_Accident_Location' : 'LSOA of Accident Location', 
-* 'Year' : 'Year', 
+* 'Year' : Year

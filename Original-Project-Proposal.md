@@ -1,6 +1,6 @@
 # Project Details
 ## Data Sources:
-- Accident Data: https://www.kaggle.com/daveianhickey/2000-16-traffic-flow-england-scotland-wales/dataPopulation 
+- Accident Data: https://www.kaggle.com/daveianhickey/2000-16-traffic-flow-england-scotland-wales/ 
 - Weather: OpenWeatherMap API
 - Original Data: https://discover.ukdataservice.ac.uk/catalogue/?sn=7752&type=Data%20catalogue#documentation
 

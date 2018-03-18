@@ -1,6 +1,8 @@
 Source: [Label Information from Original Data Source](https://discover.ukdataservice.ac.uk/catalogue/?sn=7752&type=Data%20catalogue#documentation)
 
-# Column Definitions for our Cleaned Data:
+_Note: Not all columns in the dataset from Kaggle were still utilizing their numeric codes. Including both numeric codes and equivalent values here for reference._
+
+# Column Definitions for Data:
 * **'Accident Index'**
   * Unique index of the accident
 * **'Longitude'** 
@@ -59,7 +61,7 @@ Source: [Label Information from Original Data Source](https://discover.ukdataser
   * 96 = Central
   * 97 = Strathclyde
   * 98 = Dumfries and Galloway
-* **'Accident_Severity'** 
+* **'Accident Severity'** 
   * 1 = Fatal
   * 2 = Serious
   * 3 = Minor
@@ -490,7 +492,7 @@ Source: [Label Information from Original Data Source](https://discover.ukdataser
   * 939 =  Stirling
   * 940 =  West Lothian
   * 941 =  Western Isles
-* **'Local_Authority_(Highway)'**
+* **'Local Authority (Highway)'**
   * S12000033 = Aberdeen City
   * S12000034 = Aberdeenshire
   * S12000041 = Angus
@@ -698,14 +700,14 @@ Source: [Label Information from Original Data Source](https://discover.ukdataser
   * E10000034 = Worcestershire
   * W06000006 = Wrexham
   * E06000014 = York
-* **'1st_Road_Class'**
+* **'1st Road Class'**
   * 1 = Motorway
   * 2 = A(M)
   * 3 = A
   * 4 = B
   * 5 = C
   * 6 = Unclassified
-* '1st_Road_Number'
+* '1st Road Number'
 * **'Road Type'** 
   * 1  = Roundabout
   * 2  = One way street
@@ -718,16 +720,89 @@ Source: [Label Information from Original Data Source](https://discover.ukdataser
 * **'Speed Limit'**
   * Speed limit (KM)
 * 'Junction Control'
-* '2nd_Road_Class' : '2nd Road Class', 
-* '2nd_Road_Number' : '2nd Road Number', 
-* 'Pedestrian_Crossing-Human_Control' : 'Pedestrian Crossing Human Control', 
-* 'Pedestrian_Crossing-Physical_Facilities' : 'Pedestrian Crossing Physical Facilities', 
-* 'Light_Conditions' : 'Light Conditions', 
-* 'Weather_Conditions' : 'Weather Conditions', 
-* 'Road_Surface_Conditions' : 'Road Surface Conditions', 
-* 'Special_Conditions_at_Site' : 'Special Conditions at Site', 
-* 'Carriageway_Hazards' : 'Carriageway Hazards', 
-* 'Urban_or_Rural_Area' : 1 is Urban and 2 is Rural
-* 'Did_Police_Officer_Attend_Scene_of_Accident' : 'Police Attended Scene of Accident', 
-* 'LSOA_of_Accident_Location' : 'LSOA of Accident Location', 
-* 'Year' : Year
+  * 0 = Not at junction or within 20 metres
+  * 1 = Authorised person
+  * 2 = Auto traffic signal
+  * 3 = Stop sign
+  * 4 = Give way or uncontrolled
+  * -1 = Data missing or out of range
+* '2nd Road Class'
+  * 0 = Not at junction or within 20 metres
+  * 1 = Motorway
+  * 2 = A(M)
+  * 3 = A
+  * 4 = B
+  * 5 = C
+  * 6 = Unclassified
+* '2nd Road Number' : '2nd Road Number', 
+* 'Pedestrian Crossing-Human Control'
+  * 0 = None within 50 metres 
+  * 1 = Control by school crossing patrol
+  * 2 = Control by other authorised person
+  * -1 = Data missing or out of range
+* 'Pedestrian Crossing-Physical Facilities'
+  * 0 = No physical crossing facilities within 50 metres
+  * 1 = Zebra
+  * 4 = Pelican, puffin, toucan or similar non-junction pedestrian light crossing
+  * 5 = Pedestrian phase at traffic signal junction
+  * 7 = Footbridge or subway
+  * 8 = Central refuge
+  * -1 = Data missing or out of range
+* 'Light Conditions'
+  * 1 = Daylight
+  * 4 = Darkness - lights lit
+  * 5 = Darkness - lights unlit
+  * 6 = Darkness - no lighting
+  * 7 = Darkness - lighting unknown
+  * -1 = Data missing or out of range
+* 'Weather Conditions'
+  *  1 = Fine no high winds
+  *  2 = Raining no high winds
+  *  3 = Snowing no high winds
+  *  4 = Fine + high winds
+  *  5 = Raining + high winds
+  *  6 = Snowing + high winds
+  *  7 = Fog or mist
+  *  8 = Other
+  *  9 = Unknown
+  *  -1 = Data missing or out of range
+* **'Road Surface Conditions'**
+  *  1 = Dry
+  *  2 = Wet or damp
+  *  3 = Snow
+  *  4 = Frost or ice
+  *  5 = Flood over 3cm. deep
+  *  6 = Oil or diesel
+  *  7 = Mud
+  *  -1 = Data missing or out of range  
+* **'Special Conditions at Site'**
+  *  0 = None
+  *  1 = Auto traffic signal - out
+  *  2 = Auto signal part defective
+  *  3 = Road sign or marking defective or obscured
+  *  4 = Roadworks
+  *  5 = Road surface defective
+  *  6 = Oil or diesel
+  *  7 = Mud
+  *  -1 = Data missing or out of range
+* **'Carriageway Hazards'**
+  *  0 = None
+  *  1 = Vehicle load on road
+  *  2 = Other object on road
+  *  3 = Previous accident
+  *  4 = Dog on road
+  *  5 = Other animal on road
+  *  6 = Pedestrian in carriageway - not injured
+  *  7 = Any animal in carriageway (except ridden horse)
+  *  -1 = Data missing or out of range
+* **'Urban or Rural Area'**
+  * 1 = Urban
+  * 2 = Rural
+* **'Did Police Officer Attend Scene of Accident'**
+  * 1 = Yes
+  * 2 = No
+  * 3 = No - accident was reported using a self completion  form (self rep only) 
+* **'LSOA of Accident Location'**
+  * Lower Layer Super Output Area is geographic hierarchy designed to improve the reporting of small area statistics in England and Wales.
+* **'Year'**
+  * Year
